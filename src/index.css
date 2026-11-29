@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+.sidebar {
+    width: 100px;
+    height: 250px;
+    background-color: #e22a2a;
+    transition: all 0.5s;
+}
+
+body {
+    background-color: #0F0D16;
+}
+
+.sidebar.active {
+    background-color: #900c0c;
+    width: 1000px;
+    transition: all 0.5s;
+    border-radius: 16px;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 720px;
+    width: 100%;
+
+
+}
+
+
+.step.active{
+
+background-color: #FF4D74;
+
+
+
+}
+
+.modal {
+    top: -500px;
+    position: absolute;
+    width: 500px;
+    height: 400px;
+    background-color: gold;
+    transition: all 0.5s;
+}
+
+.modal.active {
+    background-color: rgb(243, 184, 8);
+    position: absolute;
+    top: 300px;
+
+}
+
+.btn.active {
+    background-color: #3A1422;
+
+    border: 1.5px solid #FF4D74;
+
+}
